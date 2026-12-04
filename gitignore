@@ -1,0 +1,13 @@
+
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+*.log
+.DS_Store
+
+# Local test files
+test_input/
+encrypted_output/
+restored_output/
